@@ -1,3 +1,3 @@
-Welcome to the first wiki!
-
-Test!
+1 Page.
+2 Page.
+3 Page.
